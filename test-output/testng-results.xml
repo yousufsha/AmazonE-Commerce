@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-25T13:21:08 IST" name="Default suite" finished-at="2026-03-25T13:22:48 IST" duration-ms="99539">
+    <groups>
+    </groups>
+    <test started-at="2026-03-25T13:21:08 IST" name="Default test" finished-at="2026-03-25T13:22:48 IST" duration-ms="99539">
+      <class name="amazonTesting.org.JUnitTesting.AmazonSearch">
+        <test-method is-config="true" signature="startTime()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:21:08 IST" name="startTime" finished-at="2026-03-25T13:21:08 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTime -->
+        <test-method is-config="true" signature="launch()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:21:08 IST" name="launch" finished-at="2026-03-25T13:21:15 IST" duration-ms="6482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="SearchIphone()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:21:15 IST" name="SearchIphone" finished-at="2026-03-25T13:21:26 IST" duration-ms="11016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchIphone -->
+        <test-method signature="SelectIphone()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:21:26 IST" name="SelectIphone" finished-at="2026-03-25T13:22:07 IST" duration-ms="41199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SelectIphone -->
+        <test-method signature="findLanguale()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:22:07 IST" name="findLanguale" finished-at="2026-03-25T13:22:47 IST" duration-ms="40073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findLanguale -->
+        <test-method is-config="true" signature="close()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:22:47 IST" name="close" finished-at="2026-03-25T13:22:47 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="endTime()[pri:0, instance:amazonTesting.org.JUnitTesting.AmazonSearch@43bc63a3]" started-at="2026-03-25T13:22:47 IST" name="endTime" finished-at="2026-03-25T13:22:48 IST" duration-ms="675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTime -->
+      </class> <!-- amazonTesting.org.JUnitTesting.AmazonSearch -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
